@@ -1,6 +1,5 @@
-streamlit
-requests
-pandas
+streamlit>=1.50
+pandas>=2.1
 plotly
-beautifulsoup4
+requests
 lxml

@@ -11,3 +11,12 @@ services:
     environment:
       - STREAMLIT_SERVER_HEADLESS=true
     restart: unless-stopped
+
+  collector:
+    build: .
+    entrypoint: ["python", "-u", "collector.py"]
+    volumes:
+      - .:/app
+    restart: unless-stopped
+    healthcheck:
+      disable: true
