@@ -1,0 +1,12 @@
+[
+  {
+    "name": "us_market_hours",
+    "url": "https://s.yimg.com/uc/finance/cosaic/temporaryAssets/us_market_6.0.45.json?origin=ca.finance.yahoo.com",
+    "every_minutes": 1440
+  },
+  {
+    "name": "sp500",
+    "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+    "every_minutes": 1440
+  }
+]
