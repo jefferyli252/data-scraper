@@ -8,26 +8,26 @@ Reads raw HTML or file data, converts to Pandas dataframes, and displays organiz
 
 # How to run the project
 
-Without Docker compose:
+Without Docker:
 
 `python -m streamlit run app.py`
 
+Run `python collector.py` in a separate terminal for automated data collection.
+
 With Docker:
 
-`docker compose up`
+`docker compose up -d`
 
-To stop, run
-`docker compose down`
+To stop, run `docker compose down`
 
 ## Dependencies
 
 > Check if you have the following dependencies installed in your system. If not, please install them.
 - Python virtual enviroment
 - streamlit
-- requests
 - pandas
 - plotly
-- beautifulsoup
+- requests
 - lxml
 
 - Docker Desktop
